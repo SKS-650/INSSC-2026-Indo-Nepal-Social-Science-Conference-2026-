@@ -50,8 +50,6 @@
 
 ## 🏛️ Conference Details
 
-<div align="center">
-
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║        🌏  INDO–NEPAL SOCIAL SCIENCE CONFERENCE 2026  🌏            ║
@@ -86,8 +84,6 @@
 ║                                                                      ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
-
-</div>
 
 ### 📅 Important Dates
 
@@ -130,8 +126,6 @@
 > This research builds and evaluates a **deep learning detection framework** using transfer learning to flag AI-generated images
 > before they can spread as visual misinformation on social media.
 
-<div align="center">
-
 ```
 ┌────────────────────────────────────────────────────────────────────┐
 │                       🎯  RESEARCH GOAL                            │
@@ -153,8 +147,6 @@
 └────────────────────────────────────────────────────────────────────┘
 ```
 
-</div>
-
 ### 🔑 Key Contributions
 
 | # | 🏅 Contribution |
@@ -169,8 +161,6 @@
 ## 🔍 Research Problem
 
 ### Why This Matters
-
-<div align="center">
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
@@ -195,8 +185,6 @@
 │                                                                  │
 └──────────────────────────────────────────────────────────────────┘
 ```
-
-</div>
 
 ### 💥 Real-World Impact
 
@@ -223,37 +211,31 @@
 
 ### 🎯 Research Objectives
 
-<div align="center">
-
 ```
 🎯  General Objective
-└── Develop and evaluate a deep learning framework for AI-generated
-    image detection with emphasis on social media robustness
+    └── Develop and evaluate a deep learning framework for AI-generated
+        image detection with emphasis on social media robustness
 
 📌  Specific Objectives
-│
-├── O1 ── Evaluate ResNet-50, EfficientNet-B0, MobileNetV3 on CIFAKE
-│         using transfer learning from ImageNet pretrained weights
-│
-├── O2 ── Compare all models on Accuracy, Precision, Recall,
-│         F1-Score, and AUC-ROC on a held-out 20,000-image test set
-│
-├── O3 ── Assess detection robustness under 10 social media
-│         image degradation conditions
-│
-└── O4 ── Apply Grad-CAM to provide visual, human-interpretable
-          explanations of model predictions
+    │
+    ├── O1  ── Evaluate ResNet-50, EfficientNet-B0, MobileNetV3 on CIFAKE
+    │          using transfer learning from ImageNet pretrained weights
+    │
+    ├── O2  ── Compare all models on Accuracy, Precision, Recall,
+    │          F1-Score, and AUC-ROC on a held-out 20,000-image test set
+    │
+    ├── O3  ── Assess detection robustness under 10 social media
+    │          image degradation conditions
+    │
+    └── O4  ── Apply Grad-CAM to provide visual, human-interpretable
+               explanations of model predictions
 ```
-
-</div>
 
 ---
 
 ## 📊 Dataset
 
 ### 🗂️ CIFAKE Dataset
-
-<div align="center">
 
 ```
 ┌────────────────────────────────────────────────────────────────┐
@@ -277,8 +259,6 @@
 └────────────────────────────────────────────────────────────────┘
 ```
 
-</div>
-
 ### ✂️ Dataset Split
 
 | 📂 Partition | 🔢 Size | 📊 Percentage | 🎯 Purpose |
@@ -290,42 +270,36 @@
 
 ### 🔄 Preprocessing Pipeline
 
-<div align="center">
-
 ```
-📸 Raw Image (32 × 32)
-         │
-         ▼
-┌────────────────────┐
-│  🔍 Resize to      │   →  224 × 224 pixels  (CNN standard input)
-│     224 × 224      │
-└─────────┬──────────┘
-          │
-    ┌─────┴──────┐
-    │            │
-🏋️ Training   🧪 Test / Val
-    │            │
-    ▼            ▼
-🔀 Random     📐 Normalize
-  HFlip         Only
-  Rotate 10°   (no augmentation)
-  ColorJitter
-  Normalize
-    │            │
-    └─────┬──────┘
-          ▼
-  📏 ImageNet Normalization
-  mean = [0.485, 0.456, 0.406]
-  std  = [0.229, 0.224, 0.225]
+    📸  Raw Image  (32 × 32)
+              │
+              ▼
+    ┌─────────────────────┐
+    │  🔍 Resize to       │  →  224 × 224 pixels  (CNN standard input)
+    │     224 × 224       │
+    └──────────┬──────────┘
+               │
+         ┌─────┴──────┐
+         │            │
+    🏋️ Training    🧪 Test / Val
+         │            │
+         ▼            ▼
+    🔀 Random     📐 Normalize
+       HFlip         Only
+       Rotate 10°    (no augmentation)
+       ColorJitter
+       Normalize
+         │            │
+         └─────┬──────┘
+               ▼
+    📏  ImageNet Normalization
+        mean = [0.485, 0.456, 0.406]
+        std  = [0.229, 0.224, 0.225]
 ```
-
-</div>
 
 ---
 
 ## 🏗️ System Architecture
-
-<div align="center">
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -365,8 +339,6 @@
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
-</div>
-
 ---
 
 ## 🤖 Deep Learning Models
@@ -380,8 +352,6 @@
 | 🏛️ **ResNet-50** | ~25.6M | Deep residual learning with skip connections | Proven strong baseline | High-accuracy scenarios |
 
 ### 🔄 Transfer Learning Strategy
-
-<div align="center">
 
 ```
 🌍 ImageNet Weights
@@ -403,8 +373,6 @@
   Linear     Linear    Linear
  (1024→2)  (1280→2)  (2048→2)
 ```
-
-</div>
 
 ---
 
@@ -440,8 +408,6 @@
 
 ### 📊 Visual Performance Comparison
 
-<div align="center">
-
 ```
 📊  Accuracy Comparison  (%)
 ════════════════════════════════════════════════════════
@@ -471,8 +437,6 @@
                 98.0%      98.5%       99.0%      100%
 ```
 
-</div>
-
 ### 💡 Key Observations
 
 | 🔎 Finding | 📌 Detail |
@@ -490,8 +454,6 @@
 > 🧪 **Novel Contribution** — We test how well each detector holds up *after* an image has been shared on social media and undergone platform-specific processing.
 
 ### 🔨 Degradation Conditions Tested
-
-<div align="center">
 
 ```
 📱  Social Media Image Transformations
@@ -515,8 +477,6 @@
     └── σ = 25            (heavy noise)
 ```
 
-</div>
-
 ### 📉 Degradation Results
 
 > **📊 TABLE 2 — Detection Accuracy Under Social Media Degradation (EfficientNet-B0)**
@@ -535,8 +495,6 @@
 | 📡 **Additive Noise σ=10** | **63.39%** | **−35.22%** | 🔴 **Severe** |
 
 ### 🚦 Robustness Summary
-
-<div align="center">
 
 ```
 🚦  Robustness Spectrum
@@ -561,8 +519,6 @@
         super-resolution preprocessing)
 ```
 
-</div>
-
 ### ⚡ Critical Finding
 
 > 🔑 **JPEG compression does NOT damage detection** — the model stays reliable after WhatsApp/Facebook compression.
@@ -577,8 +533,6 @@
 > Grad-CAM (**Gradient-weighted Class Activation Mapping**) answers *why* the model made a prediction by highlighting which pixels mattered most.
 
 ### ⚙️ How Grad-CAM Works
-
-<div align="center">
 
 ```
 📸 Input Image
@@ -603,8 +557,6 @@
   🔴 Red   = most influential region
   🔵 Blue  = least influential region
 ```
-
-</div>
 
 ### 🔎 What the Model Focuses On
 
@@ -786,67 +738,65 @@ Open `INSSC_2026_Training.ipynb` and run all cells in sequence:
 
 ### 🗂️ Paper Structure
 
-<div align="center">
-
 ```
 📄  PAPER STRUCTURE  (INSSC_2026_Paper_REVISED.pdf)
-════════════════════════════════════════════════════════
- 📝  Abstract  (250 words)
- 🔑  Keywords  (6)
- │
- ├── 1️⃣   Introduction
- │       ├── A. Background and Motivation
- │       ├── B. Problem Statement
- │       ├── C. Research Gap
- │       ├── D. Research Questions (RQ1–RQ4)
- │       ├── E. Research Objectives (O1–O4)
- │       ├── F. Contributions (4 points)
- │       └── G. Organisation of the Paper
- │
- ├── 2️⃣   Literature Review
- │       ├── A. AI-Generated Images & Misinformation
- │       ├── B. Deep Learning for Image Classification
- │       ├── C. AI-Generated Image Detection Methods
- │       ├── D. Explainability with Grad-CAM
- │       ├── E. Robustness Under Degradation
- │       └── F. Research Gap  (TABLE I)
- │
- ├── 3️⃣   Research Methodology
- │       ├── A. Research Design
- │       ├── B. Dataset  (TABLE II)
- │       ├── C. Preprocessing & Augmentation
- │       ├── D. Model Architectures  (TABLE III)
- │       ├── E. Training Configuration
- │       ├── F. Evaluation Metrics  (Eq. 1–2)
- │       ├── G. Social Media Degradation Protocol
- │       └── H. Explainability Method
- │
- ├── 4️⃣   Results / Findings
- │       ├── A. Sample Dataset Visualisation  (Fig. 1)
- │       ├── B. Overall Model Performance  (TABLE IV)
- │       ├── C. Model Performance Comparison  (Fig. 2)
- │       ├── D. Training Convergence  (Fig. 3)
- │       ├── E. Confusion Matrix Analysis  (Fig. 4)
- │       ├── F. Social Media Degradation  (TABLE V + Fig. 5)
- │       └── G. Explainability Analysis  (Fig. 6)
- │
- ├── 5️⃣   Discussion
- │       ├── A. Interpretation of Model Performance
- │       ├── B. Comparison with Prior Studies
- │       ├── C. Robustness Findings & Implications
- │       └── D. Grad-CAM Interpretability
- │
- ├── 6️⃣   Conclusion
- ├── 7️⃣   Implications & Recommendations
- ├── 8️⃣   Limitations & Future Research
- │       ├── A. Limitations  (7 points)
- │       └── B. Future Research Directions  (8 directions)
- │
- ├── 📚  References  [1]–[25]  (IEEE format, 8pt TNR)
- └── 🙏  Acknowledgment
+════════════════════════════════════════════════════════════════════
+            📝  Abstract  (250 words)
+            🔑  Keywords  (6)
+                    │
+            ├── 1   Introduction
+            │       ├── A. Background and Motivation
+            │       ├── B. Problem Statement
+            │       ├── C. Research Gap
+            │       ├── D. Research Questions  (RQ1–RQ4)
+            │       ├── E. Research Objectives  (O1–O4)
+            │       ├── F. Contributions  (4 points)
+            │       └── G. Organisation of the Paper
+            │
+            ├── 2   Literature Review
+            │       ├── A. AI-Generated Images & Misinformation
+            │       ├── B. Deep Learning for Image Classification
+            │       ├── C. AI-Generated Image Detection Methods
+            │       ├── D. Explainability with Grad-CAM
+            │       ├── E. Robustness Under Degradation
+            │       └── F. Research Gap  (TABLE I)
+            │
+            ├── 3   Research Methodology
+            │       ├── A. Research Design
+            │       ├── B. Dataset  (TABLE II)
+            │       ├── C. Preprocessing & Augmentation
+            │       ├── D. Model Architectures  (TABLE III)
+            │       ├── E. Training Configuration
+            │       ├── F. Evaluation Metrics  (Eq. 1–2)
+            │       ├── G. Social Media Degradation Protocol
+            │       └── H. Explainability Method
+            │
+            ├── 4   Results & Findings
+            │       ├── A. Sample Dataset Visualisation  (Fig. 1)
+            │       ├── B. Overall Model Performance  (TABLE IV)
+            │       ├── C. Model Performance Comparison  (Fig. 2)
+            │       ├── D. Training Convergence  (Fig. 3)
+            │       ├── E. Confusion Matrix Analysis  (Fig. 4)
+            │       ├── F. Social Media Degradation  (TABLE V + Fig. 5)
+            │       └── G. Explainability Analysis  (Fig. 6)
+            │
+            ├── 5   Discussion
+            │       ├── A. Interpretation of Model Performance
+            │       ├── B. Comparison with Prior Studies
+            │       ├── C. Robustness Findings & Implications
+            │       └── D. Grad-CAM Interpretability
+            │
+            ├── 6   Conclusion
+            │
+            ├── 7   Implications & Recommendations
+            │
+            ├── 8   Limitations & Future Research
+            │       ├── A. Limitations  (7 points)
+            │       └── B. Future Research Directions  (8 directions)
+            │
+            ├── 📚  References  [1]–[25]  (IEEE format, 8pt TNR)
+            └── 🙏  Acknowledgment
 ```
-
-</div>
 
 ### 🔑 Key References
 
@@ -882,8 +832,6 @@ Open `INSSC_2026_Training.ipynb` and run all cells in sequence:
 
 ## 🏆 Key Findings & Conclusions
 
-<div align="center">
-
 ```
 ╔═══════════════════════════════════════════════════════════════════╗
 ║                  🏆  KEY FINDINGS AT A GLANCE                    ║
@@ -916,8 +864,6 @@ Open `INSSC_2026_Training.ipynb` and run all cells in sequence:
 ╚═══════════════════════════════════════════════════════════════════╝
 ```
 
-</div>
-
 ### 🧩 Practical Implications
 
 | 👥 Stakeholder | 💡 Implication |
@@ -944,49 +890,45 @@ Open `INSSC_2026_Training.ipynb` and run all cells in sequence:
 
 ## 🗺️ Research Journey
 
-<div align="center">
-
 ```
-📅  RESEARCH TIMELINE
-══════════════════════════════════════════════════════════════════════
+                        📅  RESEARCH  TIMELINE
+        ════════════════════════════════════════════════════════════
 
-🧭 Step 1  │  Topic Selection
-           │  └── Deep learning for AI image detection
-           │      targeting INSSC 2026 Themes 5 & 7
-           │
-📦 Step 2  │  Dataset
-           │  └── CIFAKE downloaded from Kaggle
-           │      120,000 images · 32×32px · CC0 license
-           │
-🛠️ Step 3  │  Environment Setup
-           │  └── Python 3.11.9 + PyTorch 2.6.0+cu124
-           │      RTX 3050 (local) + T4 GPU (Colab)
-           │
-🏋️ Step 4  │  Training Pipeline
-           │  └── 3 models × 5 epochs
-           │      ~90–110 min total training time
-           │
-📊 Step 5  │  Evaluation
-           │  └── 5 metrics on 20,000 test images
-           │      EfficientNet-B0 wins (98.61%)
-           │
-🌐 Step 6  │  Degradation Experiments
-           │  └── 10 social media conditions tested
-           │      JPEG = robust · noise & resize = threat
-           │
-🔥 Step 7  │  Explainability (Grad-CAM)
-           │  └── Applied to best model (EfficientNet-B0)
-           │      Texture features confirmed as key signal
-           │
-✍️ Step 8  │  Paper Writing
-           │  └── IEEE format · 8 sections · 4,800 words
-           │      5 tables · 6 figures · 25 IEEE references
-           │
-✅ Step 9  │  Final Paper
-           └── INSSC_2026_Paper_REVISED.pdf  🎉
+        🧭  Step 1  │  Topic Selection
+                    │  └── Deep learning for AI image detection
+                    │       targeting INSSC 2026 Themes 5 & 7
+                    │
+        📦  Step 2  │  Dataset
+                    │  └── CIFAKE downloaded from Kaggle
+                    │       120,000 images · 32×32px · CC0 license
+                    │
+        🛠️  Step 3  │  Environment Setup
+                    │  └── Python 3.11.9 + PyTorch 2.6.0+cu124
+                    │       RTX 3050 (local) + T4 GPU (Colab)
+                    │
+        🏋️  Step 4  │  Training Pipeline
+                    │  └── 3 models × 5 epochs
+                    │       ~90–110 min total training time
+                    │
+        📊  Step 5  │  Evaluation
+                    │  └── 5 metrics on 20,000 test images
+                    │       EfficientNet-B0 wins (98.61%)
+                    │
+        🌐  Step 6  │  Degradation Experiments
+                    │  └── 10 social media conditions tested
+                    │       JPEG = robust · noise & resize = threat
+                    │
+        🔥  Step 7  │  Explainability  (Grad-CAM)
+                    │  └── Applied to best model (EfficientNet-B0)
+                    │       Texture features confirmed as key signal
+                    │
+        ✍️  Step 8  │  Paper Writing
+                    │  └── IEEE format · 8 sections · 4,800 words
+                    │       5 tables · 6 figures · 25 IEEE references
+                    │
+        ✅  Step 9  │  Final Paper
+                    └── INSSC_2026_Paper_REVISED.pdf  🎉
 ```
-
-</div>
 
 ---
 
